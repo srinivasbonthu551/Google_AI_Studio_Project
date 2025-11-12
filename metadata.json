@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Hyderabad Restaurant Finder",
+  "description": "An application to discover the best restaurants in Hyderabad based on food preferences and location, powered by Gemini with Google Maps grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
